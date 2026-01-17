@@ -1,0 +1,8 @@
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-Cors
+pandas
+openpyxl
+python-dotenv
+Werkzeug
